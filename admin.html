@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard Admin</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="admin">
+
+<header>
+    <h1>Panel Administrador</h1>
+    <button>Editar perfil</button>
+    <a href="index.html">
+    <button type="button">Cerrar sesión</button>
+</a>
+</header>
+
+<nav>
+    <a href="#">Usuarios</a>
+    <a href="#">Reportes</a>
+    <a href="#">Configuración</a>
+</nav>
+
+<main class="container">
+    <header class="module-header">
+        <h1>Gestión de Usuarios</h1>
+        <p>Administra los usuarios del sistema</p>
+    </header>
+
+    <section class="actions-bar">
+        <button id="btn-nuevo-usuario" class="btn-new">
+            <span>+</span> Nuevo Usuario
+        </button>
+    </section>
+
+    <section class="card">
+        <table id="usuarios-tabla">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre completo</th>
+                    <th>Email</th>
+                    <th>Rol</th>
+                    <th>Fecha de registro</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="usuarios-body">
+                </tbody>
+        </table>
+    </section>
+
+    <section id="seccion-formulario" class="card" style="display:none;">
+        <h3>Crear Nuevo Usuario</h3>
+        <form id="form-usuario">
+            <div class="input-group">
+                <label>Nombre completo:</label>
+                <input type="text" id="full_name" placeholder="Ej: Juan Pérez">
+                <span id="error-full_name" class="error-text"></span>
+            </div>
+
+            <div class="input-group">
+                <label>Email:</label>
+                <input type="email" id="email_new" placeholder="correo@ejemplo.com">
+                <span id="error-email_new" class="error-text"></span>
+            </div>
+
+            <div class="input-group">
+                <label>Rol:</label>
+                <select id="role_new">
+                    <option value="user">Usuario</option>
+                    <option value="coach">Coach</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Contraseña:</label>
+                <input type="password" id="pass_new" placeholder="Mínimo 8 caracteres">
+                <span id="error-pass_new" class="error-text"></span>
+            </div>
+
+            <div class="input-group">
+                <label>Confirmar contraseña:</label>
+                <input type="password" id="pass_confirm" placeholder="Repite la contraseña">
+                <span id="error-pass_confirm" class="error-text"></span>
+            </div>
+
+            <div class="form-buttons">
+                <button type="submit" class="btn-save">Guardar Usuario</button>
+                <button type="button" onclick="cerrarFormulario()" class="btn-cancel">Cancelar</button>
+            </div>
+        </form>
+    </section>
+</main>
+
+
+<script src="config.js"></script>
+<script src="js/login.js"></script> 
+</body>
+</html>

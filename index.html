@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="login-box">
+    <img src="img/logo.png" alt="Logo" width="300">
+    <h2>Inicio de sesión</h2>
+
+    <form>
+        <label>Correo:</label>
+        <input type="email" placeholder="Correo" required>
+
+        <label>Contraseña:</label>
+        <input type="password" placeholder="Contraseña" required>
+
+        <button type="submit">Ingresar</button>
+    </form>
+
+    <div class="pie-pagina"> 
+        <a href="recover.html">¿Olvidaste la contraseña?</a> 
+        <div class="pie-pagina2"> 
+            <a href="register.html">Registrarse</a>
+            <a href="landing.html" style="color: #666; font-weight: normal; font-size: 12px; display: block; margin-top: 20px;"> Volver a la página principal</a>
+        </div>
+    </div>
+</div>
+
+<script src="config.js"></script>
+<script>
+    const loginForm = document.querySelector('form');
+
+loginForm.addEventListener('submit', async (e) => {
+    e.preventDefault(); 
+
+    const email = document.querySelector('input[type="email"]').value;
+    const password = document.querySelector('input[type="password"]').value;
+
+    try {
+        const response = await fetch(`${API_URL}/auth/login`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email, password })
+        });
+
+        const result = await response.json();
+
+        if (response.ok) {
+            localStorage.setItem('token', result.data.token);
+            localStorage.setItem('userRole', result.data.user.role);
+
+            const role = result.data.user.role;
+            if (role === 'admin') window.location.href = 'admin.html';
+            else if (role === 'coach') window.location.href = 'coach.html';
+            else window.location.href = 'usuario.html';
+            
+        } else {
+            console.error("Error en login:", result.message);
+            mostrarErrorEnPantalla(result.message);
+        }
+    } catch (error) {
+        console.error("Error de conexión:", error);
+    }
+});
+</script>
+<script src="config.js"></script>
+    <script src="js/login.js"></script> 
+</body>

@@ -1,0 +1,245 @@
+body {
+    font-family: Arial;
+    background-color: #25114499; 
+}
+
+.login-box {
+    width: 300px;
+    margin: 103px auto;
+    padding: 56px;
+    background: white;
+    text-align: center;
+    border: solid #fcb622;
+    border-radius: 42px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 8px;
+    width: 100%;
+    border-radius: 42px;
+    background: #25114499;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1a0c33;
+}
+
+img {
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.pie-pagina {
+    margin-top: 10px;
+}
+
+.pie-pagina a {
+    text-decoration: none;
+    color: #251144;
+    font-size: 14px;
+}
+
+.pie-pagina2 a {
+    display: block;
+    margin-top: 10px;
+    color: #fcb622;
+    font-weight: bold;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.card {
+    background: #eee;
+    padding: 10px;
+    margin: 5px;
+    display: inline-block;
+    border-radius: 8px;
+}
+
+.usuario header,
+.usuario nav {
+    background-color: #007BFF;
+}
+
+.coach header,
+.coach nav {
+    background-color: #28a745;
+}
+
+.admin header,
+.admin nav {
+    background-color: #6f42c1;
+}
+
+
+header button {
+    margin-left: 10px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/*  */
+.hero {
+    background: linear-gradient(rgba(37, 17, 68, 0.8), rgba(37, 17, 68, 0.8)), url('gym-bg.jpg');
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    border-radius: 0 0 50px 50px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #fcb622; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.cta-button {
+    background-color: #fcb622;
+    color: #251144;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border: none;
+    padding: 15px 30px;
+    width: auto; 
+    margin-top: 20px;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #e5a51f;
+    transform: scale(1.05);
+}
+
+
+.card-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    border-top: 5px solid #fcb622;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    width: 250px;
+}
+
+.vision-section {
+    background-color: #251144;
+    color: white;
+    border: 2px solid #fcb622;
+}
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 12px;
+    color: white;
+    font-size: 12px;
+}
+.badge-red { background-color: #dc3545; } /* Admin */
+.badge-blue { background-color: #007bff; } /* Coach */
+.badge-green { background-color: #28a745; } /* User */
+
+
+.btn-edit { background-color: #ffc107; color: black; margin-right: 5px; width: auto; }
+.btn-delete { background-color: #dc3545; color: white; width: auto; }
+
+
+.input-error {
+    border: 2px solid red !important;
+}
+
+
+.error-text {
+    color: red;
+    font-size: 12px;
+    display: none; 
+    margin-top: 5px;
+    text-align: left;
+}
+
+/* admin.html */
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 19px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: white;
+}
+.badge-admin { background-color: #6f42c1; } 
+.badge-coach { background-color: #007bff; } 
+.badge-user  { background-color: #28a745; }
+
+
+.btn-edit { background-color: #ffc107; color: #000; margin-right: 5px; width: auto; padding: 5px 10px; }
+.btn-delete { background-color: #dc3545; color: #fff; width: auto; padding: 5px 10px; }
+
+
+.btn-new {
+    background-color: #28a745;
+    margin-bottom: 20px;
+    width: auto;
+    padding: 10px 20px;
+}
+
+
+.input-error { border: 2px solid red !important; }
+.error-text {
+    color: red;
+    font-size: 12px;
+    display: none;
+    margin-top: 4px;
+}
+
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
